@@ -1,6 +1,6 @@
 ## Hi there! <img src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/Hi.gif" width="30px" alt="Waving hand"> <img src="https://flagcdn.com/w40/vn.png" width="25" alt="Vietnam flag"/>
 
-_I am a web engineer focused on web architecture and I love open source._
+_I am a web engineer who focuses on web architecture and loves open source._
 
 Now, I am learning AI technology and building web application products.
 
@@ -55,10 +55,13 @@ Now, I am learning AI technology and building web application products.
 
 ---
 
-## 🚀 My Personal Products
+## 🚀 My Personal Products, Libs
 
-_Small, focused tools that run right in the browser — each with its own identity._
+_Small, focused tools that run right in the browser - each with its own identity._
 
+<p>
+  <a href="https://sen-ui.lib.khanhnm.dev"><img src="images/card-sen-ui.svg" alt="Sen UI — a pink and white React UI library: soft defaults, themeable tokens, 54 outlined icons. Sen means lotus in Vietnamese." /></a>
+</p>
 <p>
   <a href="https://son.app.khanhnm.dev" target="_blank" rel="noopener noreferrer"><img src="images/card-son.svg" alt="Sơn - a full image editor in your browser: layers, masks, selections, PSD import. Local-first." /></a>
 </p>
